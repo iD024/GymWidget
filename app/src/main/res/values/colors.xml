@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Graphite and lime palette -->
+    <color name="widget_surface">#0D0F10</color>
+    <color name="widget_surface_elevated">#191C1E</color>
+    <color name="widget_border">#313638</color>
+    <color name="widget_border_strong">#535B60</color>
+    <color name="widget_text_primary">#F5F7F8</color>
+    <color name="widget_text_secondary">#B2BABD</color>
+    <color name="widget_accent_primary">#C1F76A</color>
+    <color name="widget_accent_primary_text">#0D0F10</color>
+    <color name="widget_accent_rest">#B1CCFF</color>
+    <color name="widget_button_tonal">#25292C</color>
+    <color name="widget_danger_text">#FFA7AD</color>
+</resources>
